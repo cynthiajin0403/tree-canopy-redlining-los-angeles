@@ -1,3 +1,4 @@
+![Map](tree_canopy_redlining_map.jpg)
 # Tree Canopy and Historical Redlining in Los Angeles
 
 This project explores the relationship between present-day tree canopy coverage and historical redlining patterns in Los Angeles.
